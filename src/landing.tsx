@@ -120,11 +120,13 @@ export function Landing() {
                       strokeLinecap="round"
                       strokeLinejoin="round"
                     >
+                      <rect className="ld-delivery-box" x="6" y="10" width="16" height="12" rx="2" />
+                      <path d="M6 23 H24 M14 32 L25 21 L34 32 H14 M25 21 H50 L34 32 M56 32 L49 17 L52 14 H57 M22 20 H29" />
                       <g className="ld-rider">
-                        <rect className="ld-delivery-box" x="3" y="11" width="17" height="13" rx="2" />
-                        <circle cx="35" cy="7" r="4.5" fill="currentColor" />
-                        <path d="M32 12 L27 22 M33 13 L46 12" />
-                        <path d="M14 32 L26 22 H42 L53 12 M42 22 L56 32 M46 11 H56" />
+                        <circle cx="42" cy="6.5" r="4" fill="currentColor" stroke="none" />
+                        <path d="M30 20 Q33 14 38 12 L44 17 L52 14" strokeWidth="3" />
+                        <path d="M30 20 L36 25 L32 31 H36" strokeWidth="3" />
+                        <path d="M30 20 L27 27 L30 34 H34" strokeWidth="2.2" opacity="0.8" />
                       </g>
                       <g className="ld-wheel">
                         <circle cx="14" cy="32" r="9" />
