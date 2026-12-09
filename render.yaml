@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: degoo-api
+    runtime: node
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.18.0
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ENCRYPTION_SECRET
+        generateValue: true
+      - key: WEB_URL
+        sync: false
+      - key: API_URL
+        sync: false
+      - key: TRUST_PROXY_HOPS
+        sync: false

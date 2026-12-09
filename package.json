@@ -1,0 +1,56 @@
+{
+  "name": "degoo",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm:api\" \"npm:web\"",
+    "web": "vite --host 0.0.0.0",
+    "api": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "seed": "node server/seed.js",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test --test-isolation=none tests/*.test.js",
+    "test:browser": "node tests/browser-smoke.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "cors": "2.8.6",
+    "dotenv": "17.4.2",
+    "express": "5.2.1",
+    "express-rate-limit": "8.7.5",
+    "helmet": "8.3.0",
+    "jsonwebtoken": "9.0.3",
+    "lucide-react": "1.59.0",
+    "mongodb": "7.9.1",
+    "multer": "2.5.0",
+    "qrcode": "1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.7",
+    "sharp": "0.35.5",
+    "socket.io": "4.8.4",
+    "socket.io-client": "4.8.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.5",
+    "@vitejs/plugin-react": "6.0.5",
+    "concurrently": "9.2.4",
+    "mongodb-memory-server": "11.2.0",
+    "playwright": "1.64.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "~6.0.3",
+    "vite": "8.3.8"
+  },
+  "overrides": {
+    "engine.io": "6.6.13",
+    "ws": "8.23.0"
+  }
+}

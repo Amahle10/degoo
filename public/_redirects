@@ -1,0 +1,7 @@
+/store/* /index.html 200
+/track/* /index.html 200
+/quote/* /index.html 200
+/dashboard /index.html 200
+/dashboard/* /index.html 200
+/login /index.html 200
+/register /index.html 200
