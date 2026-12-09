@@ -100,9 +100,44 @@ export function Landing() {
         <section className="ld-hero">
           <div className="ld-wrap ld-hero-grid">
             <div className="ld-hero-copy">
-              <p className="ld-lede-tag">
-                <span className="ld-dot" /> Built for local food businesses
-              </p>
+              <div className="ld-lede-tag">
+                <p>
+                  <span className="ld-dot" /> Built for local food businesses
+                </p>
+                <div className="ld-ride" aria-hidden="true">
+                  <div className="ld-bike">
+                    <span className="ld-puff" />
+                    <span className="ld-puff" />
+                    <span className="ld-puff" />
+                    <span className="ld-puff" />
+                    <svg
+                      viewBox="0 0 72 44"
+                      width="72"
+                      height="44"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2.4"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <g className="ld-rider">
+                        <rect className="ld-delivery-box" x="3" y="11" width="17" height="13" rx="2" />
+                        <circle cx="35" cy="7" r="4.5" fill="currentColor" />
+                        <path d="M32 12 L27 22 M33 13 L46 12" />
+                        <path d="M14 32 L26 22 H42 L53 12 M42 22 L56 32 M46 11 H56" />
+                      </g>
+                      <g className="ld-wheel">
+                        <circle cx="14" cy="32" r="9" />
+                        <path d="M14 23 V41 M5 32 H23" strokeWidth="1.6" />
+                      </g>
+                      <g className="ld-wheel">
+                        <circle cx="56" cy="32" r="9" />
+                        <path d="M56 23 V41 M47 32 H65" strokeWidth="1.6" />
+                      </g>
+                    </svg>
+                  </div>
+                </div>
+              </div>
               <h1>Your food, one link away.</h1>
               <p className="ld-lede">
                 Give your food business its own online storefront. Take orders, accept payments and serve your
